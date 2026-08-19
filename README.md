@@ -36,10 +36,6 @@ npm run build    # production build → /dist
 npm run preview  # serve /dist locally
 ```
 
-## Deploy to Vercel
-
-Push to GitHub → import the repo at [vercel.com/new](https://vercel.com/new) → click Deploy. No environment variables required.
-
 ## Project structure
 
 ```text
@@ -59,20 +55,6 @@ src/
     ├── Magnet.tsx             # pointer-based magnetic effect
     └── AnimatedText.tsx       # reveal text animation
 ```
-
-
-## Customisation
-
-| Want to change                    | Open this file                                                |
-| --------------------------------- | ------------------------------------------------------------- |
-| Name, nav links, hero text        | `src/components/HeroSection.tsx`                              |
-| About paragraph, skills list      | `src/components/AboutSection.tsx`                             |
-| Services list                     | `src/components/ServicesSection.tsx` (`SERVICES` array)       |
-| Projects, screenshots, live URLs  | `src/components/ProjectsSection.tsx` (`PROJECTS` array)       |
-| Contact methods                   | `src/components/ContactSection.tsx` (`CONTACT_METHODS` array) |
-| Project screenshots               | drop new images in `public/` and reference as `/filename.png` |
-| Brand gradient, font, dark colour | `src/index.css` and `tailwind.config.js`                      |
-| Page title, meta description      | `index.html`                                                  |
 
 ## Credits
 
